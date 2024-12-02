@@ -90,4 +90,7 @@ Context-based Entity Prune：根据相关分数计算该尾部实体与问题的
  
 3）针对效率的实验表明，使用Path-RAG能有效降低运行时间和消耗token数，使用GPT-4o和GPT-4o-mini效果更好
  
+# ToG-I: Progressively instructed knowledge graph-based large language model reasoning
+## 动机目前的技术主要集中在从 KG 中检索显性知识，LLM 直接使用检索到的具体事实和关系来构建推理链来回答问题。然而，在处理涉及逻辑推理或模棱两可意图的问题时，这些方法往往忽视了理解隐含知识的重要性。这可能会导致推理路径出现偏差，从而阻碍它们在实际应用中的适用性
+
 
